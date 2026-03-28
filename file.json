@@ -1,0 +1,29 @@
+{
+  "games": [
+    {
+      "gamename": "Gates Of Olympus",
+      "gameurl": "https://demogamesfree.pragmaticplay.net/gs2c/openGame.do?gameSymbol=vs20olympgate&websiteUrl=https%3A%2F%2Fdemogamesfree.pragmaticplay.net&jurisdiction=99&lobby_url=https%3A%2F%2Fwww.pragmaticplay.com%2Fen%2F&lang=en&cur=USD&lang=EN&cur=USD",
+      "icon": "https://example.com/icon1.png"
+    },
+    {
+      "gamename": "Game Two",
+      "gameurl": "https://example.com/game2",
+      "icon": "https://example.com/icon2.png"
+    },
+    {
+      "gamename": "Game Three",
+      "gameurl": "https://example.com/game3",
+      "icon": "https://example.com/icon3.png"
+    },
+    {
+      "gamename": "Game Four",
+      "gameurl": "https://example.com/game4",
+      "icon": "https://example.com/icon4.png"
+    },
+    {
+      "gamename": "Game Five",
+      "gameurl": "https://example.com/game5",
+      "icon": "https://example.com/icon5.png"
+    }
+  ]
+}
